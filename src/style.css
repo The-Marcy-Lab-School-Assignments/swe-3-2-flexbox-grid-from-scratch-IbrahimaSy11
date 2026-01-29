@@ -2,10 +2,19 @@
 /* ---------- CSS Reset ----------- */
 /* -------------------------------- */
 
+:root {
+  --font: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --text: #ffffff;
+  --accent: #1db954;
+  --black: #000000;
+  --dark-gray: #1e1e1e;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: var(--font);
 }
 
 ul {
@@ -14,52 +23,75 @@ ul {
 
 img {
   width: 100%;
-}
-
-body{
-  background-color: rgba(0, 0, 0, 0);
-}
-/* ================================ */
-
-header > img{
-  width: 120px;
-}
-header{
-  background-color: black;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: rgb(49, 202, 49);
-  padding: 30px;
-}
-header > nav{
-  display: flex;
-  gap: 30px;
-  padding:30px
-}
-/* ================================ */
-
-.playlists{
-  padding: 30px;
-}
-
-.mygrid{
-  display: flex;
-  gap: 20px;
-  flex-direction: column;
-  color: rgb(49, 202, 49);
-
-}
-
-
-.grid-container > figure > img{
-  width: 100px;
-  height: 100px;
   border-radius: 4px;
 }
 
-.grid-container > figure{
-  background-color: black;
+body {
+  background-color: var(--dark-gray);
+  color: var(--text);
+}
+/* ================================ */
+
+header > img {
+  width: 120px;
+}
+
+header {
+  background-color: var(--black);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--accent);
+  padding: 30px;
+}
+
+header > nav {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+}
+
+.nav-list {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-list a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-list a:hover {
+  color: var(--accent);
+}
+/* ================================ */
+
+.playlists {
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mygrid {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  color: var(--accent);
+}
+
+.grid-container {
+  color: var(--text);
+}
+
+.playlist-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 15px;
+}
+
+.playlist-list > li > figure {
+  background-color: var(--black);
   border-radius: 4px;
   display: flex;
   align-items: center;
@@ -67,92 +99,64 @@ header > nav{
   gap: 15px;
 }
 
-.grid-container {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 15px;
-  color: white;
+.playlist-list > li > figure > img {
+  width: 100px;
+  height: 100px;
+  border-radius: 4px;
 }
 
 /* ================================ */
 
 .flex-container > section {
+  color: var(--text);
+}
+
+.album-list {
   display: flex;
   gap: 20px;
-  color:white;
 }
-.flex-container > section > figure {
-  background-color: black;
+
+.album-list > li > figure {
+  background-color: var(--black);
   width: 180px;
   border-radius: 8px;
 }
 
-img{
-  border-radius: 4px;
-}
-
-.flex-container > section > figure > div {
+.album-list > li > figure > section {
   display: flex;
   flex-direction: column;
   padding: 15px;
 }
+
+figcaption {
+  font-weight: bold;
+}
+
+.album-list > li > figure > section > p {
+  font-size: 0.9rem;
+}
+
+/* ================================ */
 
 footer {
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 20px;
-  color: white;
-  background-color: rgb(42, 38, 38);
-
+  color: var(--text);
+  background-color: var(--dark-gray);
 }
 
-.mygrid2{
+.mygrid2 {
   padding-top: 40px;
   padding-bottom: 20px;
-  color: rgb(49, 202, 49);
-  
+  color: var(--accent);
 }
 
-main{
-  background-color: rgb(42, 38, 38);
+main {
+  background-color: var(--dark-gray);
 }
 
-
-span{
-  color: rgb(49, 202, 49);
+span {
+  color: var(--accent);
 }
-
-figcaption{
-  font-weight: bold;
-}
-
-.flex-container > section > figure > div > p{
-  font-size: 0.9rem;
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
